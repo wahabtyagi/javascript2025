@@ -1,0 +1,5 @@
+[
+  { "id": 1, "name": "Apple", "desc": "Red fruit", "color": "#ff0000", "image": "https://via.placeholder.com/80" },
+  { "id": 2, "name": "Banana", "desc": "Yellow fruit", "color": "#ffff00", "image": "https://via.placeholder.com/80" },
+  { "id": 3, "name": "Grapes", "desc": "Green fruit", "color": "#00ff00", "image": "https://via.placeholder.com/80" }
+]
